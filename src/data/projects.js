@@ -91,6 +91,26 @@ export const PROJECT_CATEGORIES = [
         image: "/mailbari.png",
       },
       {
+        name: "Click River Digital",
+        subtitle: "Full-Service Digital Agency Website",
+        tag: "Digital Agency",
+        description:
+          "Conversion-focused agency website that presents web, app, design and marketing services, showcases live client work and turns visitors into qualified leads.",
+        tech: ["Next.js", "React", "Tailwind CSS", "Lucide Icons", "SEO", "Vercel"],
+        live: "https://www.clickriverdigital.com/",
+        image: "/clickriver.jpg",
+      },
+      {
+        name: "Teravex Services",
+        subtitle: "Manpower Supply & Contracting Website",
+        tag: "Corporate · Qatar",
+        description:
+          "Corporate website for a Qatar manpower supply company, with a searchable job directory, sector filters and quick manpower quote requests via WhatsApp.",
+        tech: ["Next.js", "React", "Tailwind CSS", "SEO", "Vercel"],
+        live: "https://www.teravexservices.com/",
+        image: "/teravex.jpg",
+      },
+      {
         name: "Gadget & Gear",
         subtitle: "Apple Authorized Reseller E-commerce Store",
         tag: "E-commerce · Bangladesh",
