@@ -5,8 +5,8 @@
 export const PROJECT_CATEGORIES = [
   {
     id: "saas",
-    label: "SaaS & E-commerce",
-    blurb: "Full-scale platforms I designed, built and shipped end to end.",
+    label: "SaaS, E-commerce & Business Websites",
+    blurb: "Full-scale platforms and business websites I designed, built and shipped end to end.",
     projects: [
       {
         name: "Sitebari",

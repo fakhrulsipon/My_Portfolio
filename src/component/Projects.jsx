@@ -54,8 +54,8 @@ const Projects = () => {
             Featured <span className="text-gradient-primary">Projects</span>
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-slate-600 md:text-base">
-            SaaS platforms and e-commerce stores I designed, built and shipped — real products, live in
-            production.
+            SaaS platforms, e-commerce stores and business websites I designed, built and shipped — real
+            products, live in production.
           </p>
         </div>
 
