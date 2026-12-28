@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#FAFAFA" />
+  <meta name="theme-color" content="#121110" />
   <meta name="description" content="Fakhrul Islam Sipon — Senior Full Stack Developer and AI Automation Expert. SaaS products, AI workflow automation, and scalable cloud deployments." />
   <title>Fakhrul Islam Sipon — Full Stack Developer &amp; AI Automation Expert</title>
 
@@ -13,60 +13,45 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" />
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" />
 
   <!-- LCP image: start downloading before JS runs -->
   <link rel="preload" as="image" href="/Sipon.png" fetchpriority="high" />
 
   <!-- Critical preloader CSS: painted on first frame, before the JS bundle arrives -->
   <style>
-    html { background: #FAFAFA; }
+    html { background: #121110; }
     #preloader {
       position: fixed; inset: 0; z-index: 9999;
       display: grid; place-items: center;
-      background: #FAFAFA;
-      transition: opacity .5s cubic-bezier(.22,1,.36,1), visibility .5s;
+      background: #121110;
+      transition: opacity .6s cubic-bezier(.22,1,.36,1), visibility .6s;
     }
     #preloader.is-done { opacity: 0; visibility: hidden; }
-    #preloader .pl-wrap { position: relative; width: 96px; height: 96px; display: grid; place-items: center; }
-    #preloader .pl-glow {
-      position: absolute; inset: -28px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,126,41,.22), rgba(255,62,108,.12) 45%, transparent 70%);
-      animation: pl-pulse 2s ease-in-out infinite;
-    }
-    #preloader .pl-ring {
-      position: absolute; inset: 0; border-radius: 50%;
-      background: conic-gradient(from 0deg, transparent 0 35%, #FF7E29 60%, #FF3E6C 100%);
-      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
-      mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
-      animation: pl-spin 1s linear infinite;
-    }
-    #preloader .pl-badge {
-      width: 56px; height: 56px; border-radius: 18px; padding: 1.5px;
-      background: linear-gradient(135deg, #FF7E29, #FF5E4B, #FF3E6C);
-      box-shadow: 0 10px 30px rgba(255,126,41,.25);
-    }
-    #preloader .pl-badge span {
-      display: grid; place-items: center; width: 100%; height: 100%;
-      border-radius: 16.5px; background: #fff;
-      font: 900 28px/1 "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-      letter-spacing: -.05em;
-      color: #FF5E4B;
-    }
-    @keyframes pl-spin { to { transform: rotate(360deg); } }
-    @keyframes pl-pulse { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
+    #preloader .pl { display: flex; flex-direction: column; align-items: center; gap: 16px;
+      font-family: "Geist Mono", ui-monospace, Menlo, monospace; }
+    #preloader .pl-code { display: flex; align-items: center; gap: 12px; color: #fbf9f5;
+      font-size: 26px; letter-spacing: .04em; }
+    #preloader .pl-dot { width: 10px; height: 10px; border-radius: 50%; background: #ff3b2f;
+      box-shadow: 0 0 14px #ff3b2f; animation: pl-blink 1s steps(2, start) infinite; }
+    #preloader .pl-bar { width: 180px; height: 2px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+    #preloader .pl-bar span { display: block; height: 100%; background: #ff3b2f; transform-origin: left;
+      animation: pl-load .9s cubic-bezier(.22,1,.36,1) forwards; }
+    #preloader .pl-label { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #6f6a63; }
+    @keyframes pl-blink { to { visibility: hidden; } }
+    @keyframes pl-load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) {
-      #preloader .pl-ring, #preloader .pl-glow { animation: none; }
+      #preloader .pl-dot, #preloader .pl-bar span { animation: none; }
     }
   </style>
 </head>
 
 <body>
   <div id="preloader" role="status" aria-label="Loading">
-    <div class="pl-wrap">
-      <div class="pl-glow"></div>
-      <div class="pl-ring"></div>
-      <div class="pl-badge"><span>S</span></div>
+    <div class="pl">
+      <div class="pl-code"><span class="pl-dot"></span>sipon.</div>
+      <div class="pl-bar"><span></span></div>
+      <div class="pl-label">npm run build</div>
     </div>
   </div>
   <div id="root"></div>
