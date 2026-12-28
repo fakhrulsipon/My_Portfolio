@@ -25,12 +25,12 @@ const Hero = () => {
         <h1 className="text-lg font-semibold leading-tight text-[#FF7E29] md:text-xl">
           Hello, It's Me
         </h1>
-        <h1 className="mt-2 text-3xl font-bold leading-tight tracking-tight text-[#0F172A] sm:text-4xl md:text-5xl">
+        <h1 className="mt-2 text-[1.75rem] font-bold min-[360px]:text-3xl leading-tight tracking-tight text-[#0F172A] sm:text-4xl md:text-5xl">
           Fakhrul Islam Sipon
         </h1>
         <p className="mt-3 text-lg font-medium text-[#1E293B] sm:text-xl md:text-2xl">
           And I'm{" "}
-          <span className="text-xl font-bold bg-gradient-to-r from-[#FF7E29] via-[#FF5E4B] to-[#FF3E6C] bg-clip-text text-transparent sm:text-2xl md:text-3xl">
+          <span className="block whitespace-nowrap text-lg font-bold min-[360px]:text-xl sm:inline sm:whitespace-normal sm:text-2xl md:text-3xl bg-gradient-to-r from-[#FF7E29] via-[#FF5E4B] to-[#FF3E6C] bg-clip-text text-transparent">
             <Typewriter
               words={[
                 "a Senior Full Stack Developer",
@@ -48,7 +48,7 @@ const Hero = () => {
           {/* implement typewriter */}
         </p>
 
-        <p className="mx-auto mt-5 max-w-xl text-base leading-7 text-slate-600 md:mx-0 md:text-lg">
+        <p className="mx-auto mt-5 max-w-xl text-[15px] leading-7 sm:text-base text-slate-600 md:mx-0 md:text-lg">
           6 years of experience and{" "}
           <span className="font-bold text-gradient-primary">100+ production web apps</span>{" "}
           delivered. I build scalable SaaS products and AI-powered automations.
@@ -113,7 +113,7 @@ const Hero = () => {
         <div className="relative flex items-center justify-center">
           {/* Multi-layered Pulsing Radial Ambient Glow */}
           <Motion.div
-            className="absolute -inset-10 rounded-full bg-gradient-to-tr from-[#FF7E29]/25 via-[#FF5E4B]/15 to-[#FF3E6C]/25 blur-3xl pointer-events-none"
+            className="absolute -inset-4 rounded-full sm:-inset-10 bg-gradient-to-tr from-[#FF7E29]/25 via-[#FF5E4B]/15 to-[#FF3E6C]/25 blur-3xl pointer-events-none"
             animate={{ scale: [1, 1.12, 1], opacity: [0.5, 0.8, 0.5] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           />
@@ -146,9 +146,9 @@ const Hero = () => {
           </Motion.div>
 
           {/* Outer Glass Ring Frame */}
-          <div className="relative rounded-full p-3 bg-gradient-to-br from-white/90 via-slate-100/70 to-white/90 border border-slate-200/90 shadow-[0_20px_50px_rgba(15,23,42,0.08)] backdrop-blur-xl">
+          <div className="relative rounded-full p-2 sm:p-3 bg-gradient-to-br from-white/90 via-slate-100/70 to-white/90 border border-slate-200/90 shadow-[0_20px_50px_rgba(15,23,42,0.08)] backdrop-blur-xl">
             <ShimmerBorder borderWidth={2.5}>
-              <div className="relative overflow-hidden rounded-full bg-gradient-to-br from-slate-50 to-white p-3 shadow-inner">
+              <div className="relative overflow-hidden rounded-full bg-gradient-to-br from-slate-50 to-white p-2 shadow-inner sm:p-3">
                 <img
                   src="/Sipon.png"
                   alt="Fakhrul Islam Sipon Profile"
@@ -156,7 +156,7 @@ const Hero = () => {
                   height={384}
                   fetchPriority="high"
                   decoding="async"
-                  className="h-72 w-72 sm:h-80 sm:w-80 md:h-96 md:w-96 rounded-full object-cover object-top transition-transform duration-500 hover:scale-105"
+                  className="h-52 w-52 min-[360px]:h-60 min-[360px]:w-60 sm:h-80 sm:w-80 md:h-96 md:w-96 rounded-full object-cover object-top transition-transform duration-500 hover:scale-105"
                 />
               </div>
             </ShimmerBorder>

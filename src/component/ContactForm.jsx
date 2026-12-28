@@ -22,7 +22,7 @@ const Field = ({ as = "input", icon, label, className = "", ...props }) => {
             <Tag
                 {...props}
                 placeholder=" "
-                className={`peer block w-full rounded-2xl border border-slate-200 bg-slate-50/70 pl-12 pr-4 text-[15px] font-medium text-[#0F172A] shadow-[inset_0_1px_2px_rgba(15,23,42,0.04)] outline-none transition-[border-color,background-color,box-shadow] duration-300 ease-out placeholder:text-transparent hover:border-slate-300 focus:border-[#FF7E29]/70 focus:bg-white focus:shadow-[0_0_0_4px_rgba(255,126,41,0.12),0_10px_30px_-12px_rgba(255,94,75,0.35)] ${isTextarea ? "min-h-[9.5rem] resize-none pb-3 pt-7" : "h-14 pb-2 pt-6"
+                className={`peer block w-full rounded-2xl border border-slate-200 bg-slate-50/70 pl-12 pr-4 text-base font-medium text-[#0F172A] sm:text-[15px] shadow-[inset_0_1px_2px_rgba(15,23,42,0.04)] outline-none transition-[border-color,background-color,box-shadow] duration-300 ease-out placeholder:text-transparent hover:border-slate-300 focus:border-[#FF7E29]/70 focus:bg-white focus:shadow-[0_0_0_4px_rgba(255,126,41,0.12),0_10px_30px_-12px_rgba(255,94,75,0.35)] ${isTextarea ? "min-h-[9.5rem] resize-none pb-3 pt-7" : "h-14 pb-2 pt-6"
                     }`}
             />
             <Icon
@@ -93,10 +93,10 @@ const ContactForm = () => {
             <div className="section-container">
                 <div className="mb-10 text-center md:mb-12">
                     <span className="section-badge">📬 GET IN TOUCH</span>
-                    <h2 className="mt-1 text-4xl font-semibold tracking-tight text-[#0F172A] md:text-5xl">
+                    <h2 className="mt-1 text-3xl font-semibold sm:text-4xl tracking-tight text-[#0F172A] md:text-5xl">
                         Let's <span className="text-gradient-primary">Work Together</span>
                     </h2>
-                    <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
+                    <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-7 text-slate-600 sm:text-base">
                         Have a SaaS idea, a product to build, or a workflow to automate with AI? Fill out the form below and I’ll get back to you as soon as possible.
                     </p>
                 </div>
@@ -109,8 +109,8 @@ const ContactForm = () => {
                     </div>
 
                     {/* Gradient hairline border */}
-                    <div className="rounded-[2.25rem] bg-gradient-to-br from-[#FF7E29]/35 via-slate-200/70 to-[#FF3E6C]/35 p-px shadow-[0_30px_80px_-30px_rgba(15,23,42,0.25)]">
-                        <div className="relative grid overflow-hidden rounded-[calc(2.25rem-1px)] bg-white/95 lg:grid-cols-[0.95fr_1.05fr]">
+                    <div className="rounded-[1.75rem] sm:rounded-[2.25rem] bg-gradient-to-br from-[#FF7E29]/35 via-slate-200/70 to-[#FF3E6C]/35 p-px shadow-[0_30px_80px_-30px_rgba(15,23,42,0.25)]">
+                        <div className="relative grid overflow-hidden rounded-[calc(1.75rem-1px)] sm:rounded-[calc(2.25rem-1px)] bg-white/95 lg:grid-cols-[0.95fr_1.05fr]">
                             {/* Left: visual panel */}
                             <div className="relative flex flex-col justify-center gap-6 border-b border-slate-100 bg-gradient-to-br from-[#FFF7F2] via-white to-[#FFF3F6] p-6 md:p-10 lg:border-b-0 lg:border-r">
                                 <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(15,23,42,0.06)_1px,transparent_1px)] [background-size:18px_18px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />

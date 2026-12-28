@@ -24,14 +24,14 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar fixed top-0 z-50 border-b border-slate-200/80 bg-white/90 px-4 shadow-[0_4px_25px_rgba(15,23,42,0.05)] backdrop-blur-xl md:px-8 lg:px-20 text-[#0F172A]">
-      <div className="navbar-start gap-3">
+    <div className="navbar fixed top-0 z-50 min-h-14 border-b border-slate-200/80 bg-white/90 px-3 pt-[env(safe-area-inset-top)] pl-[max(0.75rem,env(safe-area-inset-left))] pr-[max(0.75rem,env(safe-area-inset-right))] shadow-[0_4px_25px_rgba(15,23,42,0.05)] backdrop-blur-xl sm:min-h-16 sm:px-4 md:px-8 lg:px-20 text-[#0F172A]">
+      <div className="navbar-start w-auto min-w-0 flex-1 gap-2 sm:gap-3 lg:w-1/2 lg:flex-initial">
         {/* Hamburger dropdown for small screens */}
         <div className="dropdown">
-          <label tabIndex={0} className="btn btn-ghost rounded-full border border-slate-200 bg-slate-100/70 lg:hidden">
+          <label tabIndex={0} aria-label="Open menu" className="btn btn-ghost btn-sm h-10 w-10 rounded-full border border-slate-200 bg-slate-100/70 p-0 sm:btn-md sm:h-12 sm:w-12 lg:hidden">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="h-6 w-6 text-[#0F172A]"
+              className="h-5 w-5 text-[#0F172A] sm:h-6 sm:w-6"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -50,14 +50,15 @@ const Navbar = () => {
               // DaisyUI dropdowns stay open while focused: blur on link tap so the menu closes
               if (e.target.closest("a")) document.activeElement?.blur();
             }}
-            className="menu menu-sm dropdown-content mt-4 w-56 gap-2 rounded-2xl border border-slate-200 bg-white p-4 text-[#0F172A] shadow-xl backdrop-blur-xl"
+            className="menu menu-sm dropdown-content mt-3 w-[min(14rem,calc(100vw-1.5rem))] gap-2 rounded-2xl border border-slate-200 bg-white p-4 text-[#0F172A] shadow-xl backdrop-blur-xl"
           >
             {Links}
           </ul>
         </div>
 
-        <a href="/#home" className="flex items-center">
-          <Logo size="md" showName={true} />
+        <a href="/#home" className="flex min-w-0 items-center">
+          <span className="sm:hidden"><Logo size="sm" showName={true} /></span>
+          <span className="hidden sm:block"><Logo size="md" showName={true} /></span>
         </a>
       </div>
 
@@ -68,7 +69,7 @@ const Navbar = () => {
       </div>
 
       {/* Buttons */}
-      <div className="flex flex-col sm:flex-row items-center gap-6 navbar-end">
+      <div className="navbar-end w-auto flex-none items-center lg:w-1/2 lg:flex-initial">
         {/* Buttons */}
         <div className="flex items-center justify-center">
           <a
@@ -86,8 +87,8 @@ const Navbar = () => {
               }}
             />
             {/* Button Content */}
-            <span className="relative z-10 flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF7E29] to-[#FF3E6C] px-6 py-2.5 text-sm font-bold text-white transition duration-300 group-hover:brightness-110 sm:px-8 sm:py-3">
-              <FaDownload className="text-lg text-white" />
+            <span className="relative z-10 flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF7E29] to-[#FF3E6C] px-3.5 py-2 text-[13px] font-bold text-white min-[360px]:px-4 min-[360px]:text-sm transition duration-300 group-hover:brightness-110 sm:px-8 sm:py-3">
+              <FaDownload className="text-sm text-white sm:text-lg" />
               Resume
             </span>
           </a>

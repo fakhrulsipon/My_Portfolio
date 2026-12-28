@@ -28,8 +28,8 @@ const Logo = ({ size = "md", showName = true, className = "" }) => {
 
       {/* Brand Name */}
       {showName && (
-        <span className={`${currentSize.text} font-bold tracking-tight text-[#0F172A] flex items-center gap-1`}>
-          <span className="bg-gradient-to-r from-[#FF7E29] to-[#FF3E6C] bg-clip-text text-transparent font-extrabold">S</span>ipon
+        <span className={`${currentSize.text} font-bold tracking-tight text-[#0F172A] flex items-center gap-1 whitespace-nowrap`}>
+          <span><span className="bg-gradient-to-r from-[#FF7E29] to-[#FF3E6C] bg-clip-text text-transparent font-extrabold">S</span>ipon</span>
           <span className="h-2 w-2 rounded-full bg-gradient-to-r from-[#FF7E29] to-[#FF3E6C] animate-pulse ml-0.5" />
         </span>
       )}

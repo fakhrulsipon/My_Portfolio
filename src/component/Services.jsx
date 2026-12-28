@@ -54,7 +54,7 @@ const PillarCard = ({ pillar }) => {
 
   const body = (
     <div
-      className={`relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-6 md:p-7 ${
+      className={`relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-5 sm:p-6 md:p-7 ${
         pillar.featured ? "bg-gradient-to-br from-[#FFF7F1] via-white to-[#FFF1F4]" : "premium-card"
       }`}
     >
@@ -117,7 +117,7 @@ const Services = () => {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <span className="section-badge">🧠 WHAT I DO</span>
-          <h2 className="mt-1 text-3xl font-semibold leading-tight tracking-tight text-[#0F172A] md:text-5xl">
+          <h2 className="mt-1 text-[1.75rem] font-semibold leading-tight min-[360px]:text-3xl tracking-tight text-[#0F172A] md:text-5xl">
             Build. Automate.{" "}
             <span className="text-gradient-primary">Scale.</span>
           </h2>

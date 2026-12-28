@@ -134,7 +134,7 @@ const ExperienceCard = ({ exp }) => {
       />
 
       <div
-        className={`premium-card relative overflow-hidden rounded-[1.5rem] p-5 transition duration-500 group-hover:-translate-y-1 md:p-7 ${
+        className={`premium-card relative overflow-hidden rounded-[1.5rem] p-4 transition duration-500 group-hover:-translate-y-1 sm:p-5 md:p-7 ${
           exp.isCurrent
             ? "border-transparent shadow-[0_24px_50px_-24px_rgba(255,94,75,0.45)]"
             : "group-hover:border-transparent group-hover:shadow-[0_24px_50px_-24px_rgba(255,94,75,0.35)]"
@@ -145,9 +145,9 @@ const ExperienceCard = ({ exp }) => {
         )}
 
         {/* Header */}
-        <div className="relative flex items-start gap-4">
+        <div className="relative flex items-start gap-3 sm:gap-4">
           <span
-            className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl text-sm font-extrabold tracking-wide md:h-14 md:w-14 md:text-base ${
+            className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl text-xs font-extrabold sm:h-12 sm:w-12 sm:rounded-2xl sm:text-sm tracking-wide md:h-14 md:w-14 md:text-base ${
               exp.isCurrent
                 ? "bg-gradient-to-br from-[#FF7E29] to-[#FF3E6C] text-white shadow-lg shadow-[#FF5E4B]/30"
                 : "bg-[#0F172A] text-white"
@@ -186,7 +186,7 @@ const ExperienceCard = ({ exp }) => {
         <p className="relative mt-5 text-sm leading-7 text-slate-600 md:text-[15px]">{exp.summary}</p>
 
         {/* Highlights */}
-        <div className="relative mt-5 rounded-2xl border border-slate-200/70 bg-slate-50/70 p-4 md:p-5">
+        <div className="relative mt-5 rounded-2xl border border-slate-200/70 bg-slate-50/70 p-3.5 sm:p-4 md:p-5">
           <h4 className="mb-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">Key highlights</h4>
           <ul className="grid grid-cols-1 gap-x-6 gap-y-2.5 md:grid-cols-2">
             {bullets.map((bullet) => (
@@ -252,16 +252,16 @@ const Experience = () => {
         </Motion.div>
 
         {/* Stats */}
-        <div className="mx-auto mb-12 grid max-w-3xl grid-cols-3 gap-3 md:mb-16 md:gap-4">
+        <div className="mx-auto mb-12 grid max-w-3xl grid-cols-3 gap-2 sm:gap-3 md:mb-16 md:gap-4">
           {STATS.map((stat) => (
             <div
               key={stat.label}
-              className="premium-card rounded-2xl px-3 py-4 text-center md:px-5 md:py-5"
+              className="premium-card rounded-2xl px-1.5 py-3.5 text-center sm:px-3 sm:py-4 md:px-5 md:py-5"
             >
               <p className="whitespace-nowrap text-base font-extrabold tracking-tight sm:text-xl md:text-3xl">
                 <span className="text-gradient-primary">{stat.value}</span>
               </p>
-              <p className="mt-1 text-[11px] font-medium leading-4 text-slate-500 md:text-sm">{stat.label}</p>
+              <p className="mt-1 text-[10px] font-medium leading-4 text-slate-500 min-[360px]:text-[11px] md:text-sm">{stat.label}</p>
             </div>
           ))}
         </div>
@@ -271,7 +271,7 @@ const Experience = () => {
           {/* Rail: centred on the nodes (20px on mobile, 200px on desktop) */}
           <div
             aria-hidden="true"
-            className="absolute bottom-6 left-5 top-6 w-0.5 -translate-x-1/2 rounded-full bg-gradient-to-b from-[#FF7E29] via-[#FF5E4B]/60 to-slate-200 md:left-[200px]"
+            className="absolute bottom-6 left-4 top-6 w-0.5 sm:left-5 -translate-x-1/2 rounded-full bg-gradient-to-b from-[#FF7E29] via-[#FF5E4B]/60 to-slate-200 md:left-[200px]"
           />
 
           <ol className="space-y-8 md:space-y-12">
@@ -297,7 +297,7 @@ const Experience = () => {
                 </div>
 
                 {/* Node */}
-                <span className="absolute left-0 top-7 z-10 md:left-[180px]">
+                <span className="absolute left-0 top-7 z-10 origin-left scale-80 sm:scale-100 md:left-[180px]">
                   <span
                     className={`relative grid h-10 w-10 place-items-center rounded-full ${
                       exp.isCurrent
@@ -313,7 +313,7 @@ const Experience = () => {
                 </span>
 
                 {/* Card */}
-                <div className="min-w-0 pl-14 md:pl-0">
+                <div className="min-w-0 pl-10 sm:pl-14 md:pl-0">
                   <ExperienceCard exp={exp} />
                 </div>
               </Motion.li>

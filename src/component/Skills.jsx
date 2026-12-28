@@ -113,7 +113,7 @@ const edgeFade = {
 const TechPill = ({ tech }) => {
   const Icon = tech.icon;
   return (
-    <div className="mx-2 flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-white px-4 py-3 shadow-[0_6px_20px_-12px_rgba(15,23,42,0.25)] transition duration-300 hover:-translate-y-0.5 hover:border-[#FF7E29]/40 hover:shadow-[0_12px_28px_-14px_rgba(255,94,75,0.45)]">
+    <div className="mx-1.5 flex items-center gap-2.5 rounded-2xl border border-slate-200/80 bg-white px-3 py-2.5 sm:mx-2 sm:gap-3 sm:px-4 sm:py-3 shadow-[0_6px_20px_-12px_rgba(15,23,42,0.25)] transition duration-300 hover:-translate-y-0.5 hover:border-[#FF7E29]/40 hover:shadow-[0_12px_28px_-14px_rgba(255,94,75,0.45)]">
       <Icon className={`text-2xl md:text-3xl ${tech.color}`} aria-hidden="true" />
       <span className="whitespace-nowrap text-sm font-semibold text-[#0F172A]">{tech.name}</span>
     </div>
@@ -133,7 +133,7 @@ const SkillCard = ({ group }) => {
       />
 
       <div
-        className={`relative flex h-full flex-col overflow-hidden rounded-[1.5rem] p-6 transition duration-500 group-hover:-translate-y-1 md:p-7 ${
+        className={`relative flex h-full flex-col overflow-hidden rounded-[1.5rem] p-5 transition duration-500 sm:p-6 group-hover:-translate-y-1 md:p-7 ${
           dark
             ? "bg-[#0F172A] text-white shadow-[0_30px_60px_-30px_rgba(15,23,42,0.7)]"
             : "premium-card group-hover:border-transparent"
@@ -206,7 +206,7 @@ export default function Skills() {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <span className="section-badge">⚡ TECH STACK</span>
-          <h2 className="mt-1 text-4xl font-semibold tracking-tight text-[#0F172A] md:text-5xl">
+          <h2 className="mt-1 text-3xl font-semibold sm:text-4xl tracking-tight text-[#0F172A] md:text-5xl">
             Skills & <span className="text-gradient-primary">Tech Stack</span>
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-slate-600 md:text-base">

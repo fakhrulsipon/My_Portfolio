@@ -52,7 +52,7 @@ const ContactCard = ({ label, value, href, icon, accent, external, breakAll }) =
     style={{ "--accent": accent }}
     className="group relative block rounded-[1.75rem] bg-gradient-to-br from-slate-200/90 via-slate-200/60 to-slate-200/90 p-px transition-[transform,box-shadow,background] duration-500 ease-out hover:-translate-y-1 hover:from-[#FF7E29]/60 hover:via-[#FF5E4B]/30 hover:to-[#FF3E6C]/60 hover:shadow-[0_24px_50px_-24px_rgba(255,94,75,0.45)] focus-ring"
   >
-    <div className="relative flex h-full items-center gap-4 overflow-hidden rounded-[calc(1.75rem-1px)] bg-white px-5 py-5 text-left md:px-6 md:py-6">
+    <div className="relative flex h-full items-center gap-3 overflow-hidden rounded-[calc(1.75rem-1px)] bg-white px-4 py-4 text-left sm:gap-4 sm:px-5 sm:py-5 md:px-6 md:py-6">
       {/* Corner glow that blooms on hover */}
       <div
         aria-hidden="true"
@@ -62,7 +62,7 @@ const ContactCard = ({ label, value, href, icon, accent, external, breakAll }) =
 
       {/* Icon tile: tinted at rest, solid gradient on hover */}
       <div
-        className="relative grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-2xl border transition-[border-color,box-shadow,transform] duration-500 ease-out group-hover:scale-105 group-hover:border-transparent group-hover:shadow-[0_10px_24px_-8px_var(--accent)]"
+        className="relative grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-2xl border sm:h-14 sm:w-14 transition-[border-color,box-shadow,transform] duration-500 ease-out group-hover:scale-105 group-hover:border-transparent group-hover:shadow-[0_10px_24px_-8px_var(--accent)]"
         style={{
           borderColor: "color-mix(in srgb, var(--accent) 22%, transparent)",
           background: "color-mix(in srgb, var(--accent) 9%, white)",
@@ -80,7 +80,7 @@ const ContactCard = ({ label, value, href, icon, accent, external, breakAll }) =
           {label}
         </p>
         <p
-          className={`mt-1 text-base font-semibold text-[#0F172A] md:text-lg ${breakAll ? "break-all" : ""}`}
+          className={`mt-1 font-semibold text-[#0F172A] md:text-lg ${breakAll ? "text-[13px] [overflow-wrap:anywhere] min-[360px]:text-sm sm:text-base" : "text-base"}`}
         >
           {value}
         </p>
@@ -102,7 +102,7 @@ const Footer = () => {
         {/* Heading */}
         <div className="mb-10 text-center">
           <span className="section-badge">📞 DIRECT CONTACT</span>
-          <h2 className="mt-1 text-4xl font-semibold tracking-tight text-[#0F172A] md:text-5xl">
+          <h2 className="mt-1 text-3xl font-semibold sm:text-4xl tracking-tight text-[#0F172A] md:text-5xl">
             Contact Information
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-7 text-slate-600">
